@@ -36,14 +36,21 @@ const TeamSection = () => {
                 <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-cyan-500/0 via-purple-500/0 to-pink-500/0 group-hover:from-cyan-500/5 group-hover:via-purple-500/5 group-hover:to-pink-500/5 transition-all duration-300"></div>
                 
                 <div className="relative z-10">
-                  {/* Profile Image */}
+                  {/* Profile Icon */}
                   <div className="relative mb-6">
-                    <div className="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-transparent bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 p-1 group-hover:animate-pulse">
-                      <img 
-                        src={member.image} 
-                        alt={member.name}
-                        className="w-full h-full rounded-full object-cover bg-slate-800"
-                      />
+                    <div className="w-24 h-24 mx-auto rounded-full flex items-center justify-center border-4 border-transparent bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 p-1 group-hover:animate-pulse">
+                      <div className="w-full h-full rounded-full bg-slate-800 flex items-center justify-center">
+                        {(() => {
+                          switch(member.id) {
+                            case 1: return <User className="w-10 h-10 text-cyan-400" />; // Lokesh - UI/UX Designer
+                            case 2: return <Code className="w-10 h-10 text-purple-400" />; // Sarah - Web Developer
+                            case 3: return <Smartphone className="w-10 h-10 text-pink-400" />; // Alex - App Developer
+                            case 4: return <Palette className="w-10 h-10 text-cyan-400" />; // Maya - Designer
+                            case 5: return <TrendingUp className="w-10 h-10 text-purple-400" />; // Jordan - Marketing
+                            default: return <User className="w-10 h-10 text-gray-400" />;
+                          }
+                        })()}
+                      </div>
                     </div>
                     
                     {/* Status Indicator */}
