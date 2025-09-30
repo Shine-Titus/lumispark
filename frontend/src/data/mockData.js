@@ -91,13 +91,6 @@ export const services = [
   },
   {
     id: 4,
-    icon: "Rocket",
-    title: "Digital Identity Setup",
-    description: "End-to-end branding & online presence for startups and businesses",
-    features: ["Complete Branding", "Website + Social Media", "Content Strategy", "Launch Support"]
-  },
-  {
-    id: 5,
     icon: "Sparkles",
     title: "Custom Projects",
     description: "Tailored solutions for unique business needs and requirements",
