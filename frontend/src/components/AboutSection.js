@@ -40,18 +40,17 @@ const AboutSection = () => {
               </h3>
               <div className="space-y-6 text-lg text-gray-300 leading-relaxed">
                 <p>
-                  At <span className="text-cyan-400 font-semibold">LumiSpark Studio</span>, we blend design, 
-                  technology, and innovation to craft digital experiences that light up your brand.
+                  Every great idea begins with a <span className="text-cyan-400 font-semibold">spark</span>. 
+                  At <span className="text-purple-400 font-semibold">LumiSpark Studio</span>, we nurture that 
+                  spark with <span className="text-pink-400 font-semibold">design and code</span>, transforming 
+                  visions into striking digital products.
                 </p>
                 <p>
-                  With expertise across <span className="text-purple-400">web development</span>, 
-                  <span className="text-pink-400"> app creation</span>, and 
-                  <span className="text-cyan-400"> creative design</span>, our 5-member team delivers 
-                  agency-quality work with the agility of freelancers.
-                </p>
-                <p>
-                  We came together with a shared passion for creating digital solutions that don't just 
-                  look beautiful, but solve real problems and drive meaningful results for our clients.
+                  From <span className="text-cyan-400">sleek websites</span> to 
+                  <span className="text-purple-400"> impactful brand identities</span>, we create experiences 
+                  that <span className="text-pink-400 font-semibold">connect</span>, 
+                  <span className="text-cyan-400 font-semibold"> inspire</span>, and 
+                  <span className="text-purple-400 font-semibold"> shine online</span>.
                 </p>
               </div>
             </div>
