@@ -43,8 +43,11 @@ const HeroSection = () => {
 
           {/* Subheadline */}
           <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-4xl mx-auto leading-relaxed">
-            We are a creative tech studio of <span className="text-cyan-400 font-semibold">5 passionate developers</span> and 
-            <span className="text-purple-400 font-semibold"> designers</span>, building stunning websites, powerful apps, and impactful brand identities.
+            <span className="text-cyan-400 font-semibold">LumiSpark Studio</span> blends creativity and technology to craft 
+            <span className="text-purple-400 font-semibold"> stunning websites</span>, 
+            <span className="text-pink-400 font-semibold"> powerful apps</span>, and 
+            <span className="text-cyan-400 font-semibold"> bold brand identities</span>. 
+            We transform sparks of imagination into digital experiences that shine.
           </p>
 
           {/* Feature Highlights */}
