@@ -55,12 +55,11 @@ const Footer = () => {
             {/* Brand Section */}
             <div className="lg:col-span-2">
               <div className="mb-6">
-                <h3 className="text-3xl font-bold mb-4">
-                  <span className="bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 bg-clip-text text-transparent">
-                    LumiSpark
-                  </span>
-                  <span className="text-cyan-400 ml-2">Studio</span>
-                </h3>
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_design-coders/artifacts/6q482sfp_WhatsApp%20Image%202025-09-30%20at%2019.38.16_4e3897e8.jpg" 
+                  alt="LumiSpark Studio"
+                  className="h-16 w-auto object-contain mb-4"
+                />
                 <p className="text-lg text-gray-300 font-medium">
                   Where Creativity Meets Code
                 </p>
