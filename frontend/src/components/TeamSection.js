@@ -1,5 +1,5 @@
 import React from 'react';
-import { Github, Linkedin, Twitter, ExternalLink } from 'lucide-react';
+import { Github, Linkedin, Twitter, ExternalLink, User, Code, Smartphone, Palette, TrendingUp } from 'lucide-react';
 import { teamMembers } from '../data/mockData';
 
 const TeamSection = () => {
