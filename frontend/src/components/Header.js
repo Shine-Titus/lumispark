@@ -40,11 +40,12 @@ const Header = () => {
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <div className="text-2xl font-bold">
-            <span className="bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 bg-clip-text text-transparent">
-              LumiSpark
-            </span>
-            <span className="text-cyan-400 ml-2">Studio</span>
+          <div className="flex items-center">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_design-coders/artifacts/6q482sfp_WhatsApp%20Image%202025-09-30%20at%2019.38.16_4e3897e8.jpg" 
+              alt="LumiSpark Studio"
+              className="h-10 w-auto object-contain"
+            />
           </div>
 
           {/* Desktop Navigation */}
