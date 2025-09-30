@@ -3,10 +3,10 @@ export const teamMembers = [
   {
     id: 1,
     name: "Lokesh A",
-    role: "Project Lead & Client Communication",
+    role: "UI/UX Designer & Accounts Manager",
     image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
-    bio: "Leading projects and ensuring seamless client communication with 5+ years of experience.",
-    skills: ["Project Management", "Client Relations", "Strategy"],
+    bio: "Creative designer specializing in user experience design, account management, and visual content creation with Canva.",
+    skills: ["UI/UX Design", "Accounts Management", "Canva Designer", "Client Relations"],
     social: {
       linkedin: "#",
       github: "#",
